@@ -16,17 +16,17 @@
 
 <body class="bg-gray-50 text-gray-800">
 
-    <!-- Barra de Navegação -->
+
     <nav class="w-full bg-white shadow-sm fixed top-0 z-50">
         <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
             <div class="text-xl font-bold text-gray-900">André Lucas</div>
             <div class="hidden md:flex space-x-6 text-sm font-semibold">
                 <a href="#sobre" class="hover:text-blue-600 transition">Sobre</a>
                 <a href="#projetos" class="hover:text-blue-600 transition">Projetos</a>
-                <a href="#projetos" class="hover:text-blue-600 transition">Ferramentas</a>
+                <a href="#ferramentas" class="hover:text-blue-600 transition">Ferramentas</a>
                 <a href="#experiencia" class="hover:text-blue-600 transition">Experiência</a>
                 <a href="#formacao" class="hover:text-blue-600 transition">Formação</a>
-
+                <a href="#idiomas" class="hover:text-blue-600 transition">Idiomas</a>
                 <a href="#contatos" class="hover:text-blue-600 transition">Contatos</a>
             </div>
         </div>
@@ -34,7 +34,7 @@
 
     <main class="max-w-5xl mx-auto px-4 py-12 mt-20">
 
-        <!-- Seção: Perfil e Sobre -->
+
         <section id="sobre" class="flex flex-col md:flex-row gap-12 items-center md:items-start mb-20">
             <div class="flex-shrink-0 text-center md:w-1/3">
 
@@ -68,13 +68,13 @@
             </div>
         </section>
 
-        <!-- Seção: Projetos (Destacando GitHub) -->
+
         <section id="projetos" class="mb-20">
             <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Projetos e Práticas</h2>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-                <!-- Projeto 1: Análise de Dados PRF -->
+
                 <div
                     class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
                     <div>
@@ -90,6 +90,10 @@
                         </p>
                     </div>
                     <div class="flex gap-2 mt-4 flex-wrap">
+                        <a href="https://github.com/andrezlucas/Analise-Exploratoria-Acidentes-PRF-2024-vs-2025"
+                            target="_blank"
+                            class="px-3 py-1 bg-gray-100 hover:bg-gray-200 border border-gray-300 text-xs font-semibold rounded text-gray-700 transition">Ver
+                            no GitHub</a>
                         <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Excel (Fórmulas
                             & Gráficos)</span>
                         <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">CRISP-DM</span>
@@ -100,7 +104,7 @@
                     </div>
                 </div>
 
-                <!-- Projeto 2: FAP  -->
+
                 <div
                     class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
                     <div>
@@ -125,8 +129,7 @@
                     </div>
                 </div>
 
-                <!-- Projeto 3: Desenvolvimento Web -->
-                <!-- Card Escola Sapiros: Estratégico e Completo -->
+
                 <div
                     class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
                     <div>
@@ -145,7 +148,7 @@
                     </div>
 
 
-                    <!-- Tags Técnicas (Stack e Conceitos de Dados) -->
+
                     <div class="flex gap-2 mt-4 flex-wrap">
                         <span
                             class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">NestJS/React</span>
@@ -163,7 +166,7 @@
                 </div>
 
 
-                <!-- Card 4: Laboratório de Backend BFD -->
+
                 <div
                     class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
                     <div>
@@ -195,8 +198,8 @@
             </div>
         </section>
 
-        <!-- Seção: Ferrametnas (Tags) -->
-        <section id=ferramentas class="mb-20">
+
+        <section id="ferramentas" class="mb-20">
             <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Ferramentas e Tecnologias
             </h2>
             <div class="flex flex-wrap gap-3">
@@ -212,14 +215,13 @@
                 <span
                     class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">JavaScript
                     / Node.js</span>
-                </span>
                 <span
                     class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Git
                     & GitHub</span>
             </div>
         </section>
 
-        <!-- Seção: Experiência Profissional -->
+
         <section id="experiencia" class="mb-20">
             <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Experiência Profissional
             </h2>
@@ -256,75 +258,105 @@
             </div>
         </section>
 
-        <!-- Seção: Formação Acadêmica -->
+
         <section id="formacao" class="mb-20">
-            <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Formação Acadêmica e Cursos
+            <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Formação Acadêmica
             </h2>
             <div class="space-y-6">
 
-                <div class="space-y-6">
 
-                    <!-- 2026 - 2027: SENAI -->
-                    <div class="flex gap-4 items-start">
-                        <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Ago 2026 - Dez 2027</div>
-                        <div>
-                            <h3 class="font-bold text-gray-900">Técnico em Informática para Internet — SENAI PE</h3>
-                            <p class="text-sm text-gray-600 mt-1 text-justify">
-                                Formação técnica em Tecnologia da Informação, com foco em programação, desenvolvimento
-                                de sistemas e projetos práticos
-                            </p>
-                        </div>
+                <div class="flex gap-4 items-start">
+                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Ago 2026 - Dez 2027</div>
+                    <div>
+                        <h3 class="font-bold text-gray-900">Técnico em Informática para Internet | SENAI PE</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Formação técnica em Tecnologia da Informação, com foco em programação, desenvolvimento
+                            de sistemas e projetos práticos
+                        </p>
                     </div>
-
-                    <!-- 2021 - 2022: Graduação -->
-                    <div class="flex gap-4 items-start">
-                        <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Fev 2021 - Dez 2022</div>
-                        <div>
-                            <h3 class="font-bold text-gray-900">Graduação em Marketing — UNIBRA</h3>
-                            <p class="text-sm text-gray-600 mt-1 text-justify">
-                                Formação superior com foco em visão estratégica de negócios, análise de mercado e
-                                comportamento do consumidor.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- 2026: FAP -->
-                    <div class="flex gap-4 items-start">
-                        <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Jun 2026 - Dez 2026</div>
-                        <div>
-                            <h3 class="font-bold text-gray-900"> Análise de dados - Programa FAP (Softex/Aponti)</h3>
-                            <p class="text-sm text-gray-600 mt-1 text-justify">
-                                Capacitação intensiva e prática do programa FAP (Softex/Aponti) estruturada sob a
-                                metodologia CRISP-DM. Abrange o ciclo completo de Análise Exploratória de Dados (EDA) e
-                                extração de métricas com Python (Pandas), consultas SQL integradas ao DuckDB, além de
-                                construção de relatórios e dashboards no Power BI e Excel.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- 2025: Bolsa Futuro Digital -->
-                    <div class="flex gap-4 items-start">
-                        <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Ago 2025 - Fev 2026</div>
-                        <div>
-                            <h3 class="font-bold text-gray-900">JavaScript com Node.js - Bolsa Futuro Digital (Softex /
-                                Aponti)</h3>
-                            <p class="text-sm text-gray-600 mt-1 text-justify">
-                                Curso e acervo prático pelo programa Bolsa Futuro Digital (Softex/Aponti). Documenta a
-                                evolução técnica em desenvolvimento backend, com foco em lógica de programação,
-                                Programação Orientada a Objetos (POO), construção de APIs com Node.js e TypeScript, além
-                                da estruturação e uso de bancos de dados relacionais (MySQL).
-                            </p>
-                        </div>
-                    </div>
-
-
-
                 </div>
+
+
+                <div class="flex gap-4 items-start">
+                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Fev 2021 - Dez 2022</div>
+                    <div>
+                        <h3 class="font-bold text-gray-900">Graduação em Marketing | UNIBRA</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Formação superior com foco em visão estratégica de negócios, análise de mercado e
+                            comportamento do consumidor.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="border-t border-gray-200 pt-6 mt-6"></div>
+
+                <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Capacitações & Cursos
+                </h2>
+
+
+
+                <div class="flex gap-4 items-start">
+                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Jun 2026 - Dez 2026</div>
+                    <div>
+                        <h3 class="font-bold text-gray-900"> Análise de dados | Programa FAP (Softex/Aponti)</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Capacitação intensiva e prática do programa FAP (Softex/Aponti) estruturada sob a
+                            metodologia CRISP-DM. Abrange o ciclo completo de Análise Exploratória de Dados (EDA) e
+                            extração de métricas com Python (Pandas), consultas SQL integradas ao DuckDB, além de
+                            construção de relatórios e dashboards no Power BI e Excel.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 items-start">
+                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Jun 2026 - Jul 2026 </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900">Fundamentos de Data Science e Inteligência Artificial | Data
+                            Science Academy</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Curso introdutório aos fundamentos de Ciência de Dados e Inteligência Artificial, com foco
+                            em cultura orientada a dados, estatística aplicada, Machine Learning e tomada de decisão.
+                            Abordou a metodologia CRISP-DM e ferramentas como Python, SQL e Business Intelligence, além
+                            de aspectos éticos e aplicações de IA no mercado.
+
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="flex gap-4 items-start">
+                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Ago 2025 - Fev 2026</div>
+                    <div>
+                        <h3 class="font-bold text-gray-900">JavaScript com Node.js | Bolsa Futuro Digital (Softex /
+                            Aponti)</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Curso e acervo prático pelo programa Bolsa Futuro Digital (Softex/Aponti). Documenta a
+                            evolução técnica em desenvolvimento backend, com foco em lógica de programação,
+                            Programação Orientada a Objetos (POO), construção de APIs com Node.js e TypeScript, além
+                            da estruturação e uso de bancos de dados relacionais (MySQL).
+                        </p>
+                    </div>
+                </div>
+
+            </div>
         </section>
 
 
+        <section id="idiomas" class="mb-20">
+            <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Idiomas
+            </h2>
+            <div class="flex flex-wrap gap-3">
+                <span
+                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Português:
+                    Nativo</span>
+                <span
+                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Inglês:
+                    Intermediário</span>
 
-        <!-- Seção: Contato -->
+        </section>
+
+
         <section id="contatos" class="mb-20 border-t border-gray-200 pt-10">
             <h2 class="text-2xl font-bold text-gray-900 mb-6 text-center">Contato</h2>
             <div class="flex flex-col md:flex-row justify-center gap-8 text-center md:text-left">

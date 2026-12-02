@@ -16,7 +16,6 @@
 
 <body class="bg-gray-50 text-gray-800">
 
-
     <nav class="w-full bg-white shadow-sm fixed top-0 z-50">
         <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
             <div class="text-xl font-bold text-gray-900">André Lucas</div>
@@ -34,91 +33,101 @@
 
     <main class="max-w-5xl mx-auto px-4 py-12 mt-20">
 
-
         <section id="sobre" class="flex flex-col md:flex-row gap-12 items-center md:items-start mb-20">
             <div class="flex-shrink-0 text-center md:w-1/3">
-
                 <img src="img/Foto de perfil.png" alt="André Lucas"
                     class="w-48 h-48 rounded-full object-cover shadow-lg mx-auto mb-4">
                 <h1 class="text-3xl font-bold text-gray-900">André Lucas</h1>
                 <p class="text-lg text-gray-600 mt-1">Analista de Dados</p>
-                <p class="text-sm text-gray-500 font-semibold mt-1">Mercadólogo & Estudante de TI</p>
+                <p class="text-sm text-gray-500 font-semibold mt-1">Mercadólogo | Dados e IA</p>
             </div>
 
             <div class="flex-1 md:w-2/3">
                 <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-4">Sobre</h2>
                 <p class="text-gray-700 leading-relaxed mb-4 text-justify">
-                    Sou formado em Marketing pela UNIBRA e estou em transição para a área de Análise de Dados, buscando
-                    unir visão de negócios e tecnologia para transformar dados em informações úteis para tomada de
-                    decisão.
+                    Graduado em Marketing pela UNIBRA, uno a visão estratégica de negócios à capacidade técnica de
+                    extrair, tratar e analisar dados para orientar decisões corporativas.
                 </p>
                 <p class="text-gray-700 leading-relaxed mb-4 text-justify">
-                    Tenho base técnica em programação (JavaScript, Python e SQL) construída através de cursos como o
-                    Bolsa Futuro Digital e o programa FAP, o que me ajuda a compreender melhor a manipulação de dados e
-                    o desenvolvimento de soluções tecnológicas. Profissionalmente, tive a oportunidade de atuação
-                    prática na Sião como Auxiliar de Documentação, realizando a conferência e validação humana de
-                    documentos cartorários transcritos por sistemas de Inteligência Artificial, garantindo a acurácia
-                    das informações.
+                    Possuo vivência prática na Sião como Auxiliar de Documentação, atuando com auditoria
+                    (Human-in-the-Loop) e controle de qualidade de dados estruturados (XML/HTML) extraídos por sistemas
+                    de Inteligência Artificial, assegurando integridade de schema e conformidade com a LGPD.
                 </p>
                 <p class="text-gray-700 leading-relaxed text-justify">
-                    Atualmente, sou aluno do curso Técnico em Informática para Internet no SENAI PE, onde também
-                    participo da Residência em Dados e Inteligência Artificial, uma formação prática fruto da parceria
-                    entre SENAI, Porto Digital e Deloitte.
+                    Atualmente, curso Técnico em Informática para Internet no SENAI PE e concluo a Residência em Dados
+                    e Inteligência Artificial (Deloitte, SENAI e Porto Digital) e o programa de Análise de Dados (FAP),
+                    aplicando Python, SQL, FastAPI, integração com LLMs, regras determinísticas de negócio e
+                    observabilidade com Langfuse.
                 </p>
             </div>
         </section>
-
 
         <section id="projetos" class="mb-20">
             <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Projetos e Práticas</h2>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-
                 <div
                     class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
                     <div>
-                        <h3 class="text-lg font-bold text-gray-900 mb-2" style="text-align: center;">Análise
-                            Exploratória: Acidentes PRF </h3>
-                        <h3 class="text-lg font-bold text-gray-900 mb-2" style="text-align: center;">(2024 vs
-                            2025)</h3>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2 text-center">Vértice Óptica: Consultoria
+                            Visagista com IA Multimodal</h3>
                         <p class="text-sm text-gray-600 mb-4 text-justify">
-                            Aplicação prática da metodologia CRISP-DM para análise de segurança viária. Envolveu
-                            preparação de dados abertos, criação de variável-alvo condicional, mapeamento de padrões
-                            (causas, letalidade por fase do dia/pista) e análise comparativa entre os anos de 2024 e
-                            2025.
+                            Pipeline desenvolvido em Python e FastAPI integrando modelos multimodais e de texto (Gemini
+                            API) com validação estruturada via Pydantic e regras determinísticas no backend para evitar
+                            alucinações. Conta com rastreamento de traces, latência, tokens e custos via Langfuse SDK,
+                            processamento em memória (LGPD) e testes automatizados com Pytest.
                         </p>
                     </div>
                     <div class="flex gap-2 mt-4 flex-wrap">
-                        <a href="https://github.com/andrezlucas/Analise-Exploratoria-Acidentes-PRF-2024-vs-2025"
-                            target="_blank"
+                        <a href="https://github.com/andrezlucas/vertice-optica-ia" target="_blank"
                             class="px-3 py-1 bg-gray-100 hover:bg-gray-200 border border-gray-300 text-xs font-semibold rounded text-gray-700 transition">Ver
                             no GitHub</a>
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Excel (Fórmulas
-                            & Gráficos)</span>
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">CRISP-DM</span>
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Tabelas
-                            Dinâmicas</span>
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Data
-                            Visualization</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Python &
+                            FastAPI</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Gemini API</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Pydantic</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Langfuse</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Pytest</span>
                     </div>
                 </div>
-
 
                 <div
                     class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
                     <div>
-                        <h3 class="text-lg font-bold text-gray-900 mb-2" style="text-align: center">Práticas de
-                            Analytics & Manipulação de Dados
-                        </h3>
-                        <h3 class="text-lg font-bold text-gray-900 mb-2" style="text-align: center;">(Programa FAP)</h3>
-                        <p class="text-sm text-gray-600 mb-4 text-justify">Práticas estruturadas sob a metodologia
-                            CRISP-DM
-                            em andamento do programa FAP. Envolveu a condução de Análise Exploratória de Dados (EDA)
-                            utilizando Python (Pandas) e consultas em SQL de alta performance integradas ao DuckDB para
-                            extração de métricas.
+                        <h3 class="text-lg font-bold text-gray-900 mb-2 text-center">Análise de Acidentes Rodoviários
+                            Federais (PRF 2023-2025)</h3>
+                        <p class="text-sm text-gray-600 mb-4 text-justify">
+                            Pipeline de limpeza, tratamento e estruturação da base aberta da PRF (2023 a 2025) em Python
+                            para Análise Exploratória de Dados (EDA). Aplicação de análises estatísticas e cálculo de
+                            risco relativo (Lift) para identificação de padrões operacionais e apoio à tomada de
+                            decisão.
+                        </p>
                     </div>
-                    <div class="flex gap-2 mt-4">
+                    <div class="flex gap-2 mt-4 flex-wrap">
+                        <a href="https://github.com/andrezlucas/acidentes-rodoviarios-prf-python" target="_blank"
+                            class="px-3 py-1 bg-gray-100 hover:bg-gray-200 border border-gray-300 text-xs font-semibold rounded text-gray-700 transition">Ver
+                            no GitHub</a>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Python</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Pandas</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">ETL & EDA</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Estatística
+                            (Lift)</span>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2 text-center">Práticas de Analytics & Manipulação
+                            de Dados (Programa FAP)</h3>
+                        <p class="text-sm text-gray-600 mb-4 text-justify">
+                            Práticas estruturadas sob a metodologia CRISP-DM no programa FAP (Softex/Aponti). Envolveu a
+                            condução de Análise Exploratória de Dados (EDA) utilizando Python (Pandas) e consultas em
+                            SQL integradas ao DuckDB para extração de métricas e indicadores.
+                        </p>
+                    </div>
+                    <div class="flex gap-2 mt-4 flex-wrap">
                         <a href="https://github.com/andrezlucas/FAP-2026-AnaliseDados" target="_blank"
                             class="px-3 py-1 bg-gray-100 hover:bg-gray-200 border border-gray-300 text-xs font-semibold rounded text-gray-700 transition">Ver
                             no GitHub</a>
@@ -129,75 +138,32 @@
                     </div>
                 </div>
 
-
                 <div
                     class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
                     <div>
-                        <!-- Título Focado na Solução de Dados (Centralização/Gestão/Analytics) -->
-                        <h3 class="text-lg font-bold text-gray-900 mb-2" style="text-align: center;">Escola Sapiros:
-                            Plataforma de Gestão Escolar (Full Stack)</h3>
-
-                        <!-- Descrição Estratégica: Contexto, Problema Resolvido, Valor Técnico e Valor de Negócio -->
+                        <h3 class="text-lg font-bold text-gray-900 mb-2 text-center">Dashboard Executivo: Segurança
+                            Viária Nacional (PRF 2025)</h3>
                         <p class="text-sm text-gray-600 mb-4 text-justify">
-                            Desenvolvimento colaborativo de um MVP funcional para a Aponti, como projeto final do Bolsa
-                            Futuro Digital. A plataforma visa centralizar informações escolares de pequeno e médio
-                            porte, substituindo planilhas desconectadas por um sistema moderno e seguro. Implementa
-                            dashboards pedagógicos com indicadores de desempenho e rastreamento de evolução por
-                            habilidades, além de controle rigoroso de acesso (RBAC).
+                            Painel analítico interativo em Power BI estruturado em 11 páginas para diagnóstico de 72,5
+                            mil sinistros rodoviários. Inclui modelagem analítica com medidas DAX (taxas de fatalidade,
+                            letalidade e curva de Pareto 80/20), matrizes de calor temporais e mapeamento coroplético
+                            municipal de Pernambuco via arquivo GeoJSON.
                         </p>
                     </div>
-
-
-
                     <div class="flex gap-2 mt-4 flex-wrap">
-                        <span
-                            class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">NestJS/React</span>
-
-                        <span
-                            class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">TypeScript</span>
-
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">MySQL</span>
-
-
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">RBAC</span>
-
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">MVP</span>
-                    </div>
-                </div>
-
-
-
-                <div
-                    class="bg-white p-6 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-lg font-bold text-gray-900 mb-2" style="text-align: center;">Práticas de Backend
-                            JavaScript com Node.js</h3>
-                        <h3 class="text-lg font-bold text-gray-900 mb-2" style="text-align: center;">(Programa BFD)</h3>
-                        <p class="text-sm text-gray-600 mb-4 text-justify">
-                            Acervo prático do programa Bolsa Futuro Digital (Softex/Aponti). O repositório documenta a
-                            evolução técnica desde a lógica de programação até a construção de infraestrutura, com forte
-                            foco em Modelagem Conceitual/Lógica de Bancos de Dados e Programação Orientada a Objetos
-                            (POO).
-                        </p>
-                    </div>
-                    <div class="flex gap-2 mt-4 flex-wrap ">
-                        <a href="https://github.com/andrezlucas/Bolsa-Futuro-Digital-Backend-JS" target="_blank"
+                        <a href="https://github.com/andrezlucas/dashboard-acidentes-prf-2025" target="_blank"
                             class="px-3 py-1 bg-gray-100 hover:bg-gray-200 border border-gray-300 text-xs font-semibold rounded text-gray-700 transition">Ver
                             no GitHub</a>
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">JavaScript &
-                            TypeScript</span>
-
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Node.js</span>
-
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">MySQL</span>
-
-                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">POO</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Power BI</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">DAX</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">Pareto
+                            (80/20)</span>
+                        <span class="px-2 py-1 bg-gray-100 text-xs font-semibold rounded text-gray-600">GeoJSON</span>
                     </div>
                 </div>
 
             </div>
         </section>
-
 
         <section id="ferramentas" class="mb-20">
             <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Ferramentas e Tecnologias
@@ -205,22 +171,30 @@
             <div class="flex flex-wrap gap-3">
                 <span
                     class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Python
-                    & Pandas</span>
+                    (Pandas & Scikit-Learn)</span>
+                <span
+                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">FastAPI
+                    & APIs REST</span>
+                <span
+                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Gemini
+                    API & Engenharia de Prompts</span>
+                <span
+                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Pydantic
+                    & Langfuse</span>
                 <span
                     class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">SQL
-                    & Bancos Relacionais</span>
+                    (DuckDB, MySQL, SQLite)</span>
                 <span
                     class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Power
-                    BI & Excel</span>
+                    BI (DAX, Power Query) & Excel</span>
                 <span
-                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">JavaScript
-                    / Node.js</span>
+                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Data
+                    Quality, ETL & LGPD</span>
                 <span
-                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Git
-                    & GitHub</span>
+                    class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Pytest,
+                    Git & GitHub</span>
             </div>
         </section>
-
 
         <section id="experiencia" class="mb-20">
             <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Experiência Profissional
@@ -228,113 +202,129 @@
             <div class="space-y-6">
 
                 <div class="flex gap-4 items-start">
-                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Fev 2026 - Jun 2026</div>
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Fev 2026 - Jun 2026
+                    </div>
                     <div>
-                        <h3 class="font-bold text-gray-900">Auxiliar de Documentação | Data Quality com uso de IA </h3>
-                        <h3 class="font-bold text-gray-600 mt-1">SIÃO - Governança em Dados | Recife, PE </h3>
-
-
-                        <p class="text-sm text-gray-600 mt-1" style="text-align: justify;">Atuação na validação e
-                            revisão de dados extraídos por
-                            sistemas de IA, com conferência de informações em formatos estruturados como XML e HTML.
-                            Identificação e correção de inconsistências, garantindo precisão, consistência e qualidade
-                            dos dados, em conformidade com as normas do Direito Notarial e Registral e com a LGPD.</p>
+                        <h3 class="font-bold text-gray-900">Auxiliar de Documentação | Data Quality com uso de IA</h3>
+                        <h3 class="font-bold text-gray-600 mt-1">SIÃO - Governança em Dados | Recife, PE</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">Auditoria (Human-in-the-Loop) e revisão de
+                            dados extraídos por sistemas de IA, com conferência de integridade de schema em formatos
+                            estruturados (XML e HTML). Identificação e correção de inconsistências em bases extraídas,
+                            garantindo confiabilidade, qualidade dos dados e conformidade com a LGPD.</p>
                     </div>
                 </div>
 
                 <div class="flex gap-4 items-start">
-                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Mai 2022 - Mar 2024</div>
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Jan 2023 - Mar 2024
+                    </div>
                     <div>
-                        <h3 class="font-bold text-gray-900">Operador de Telemarketing | Suporte Operacional e Dados
-                        </h3>
-                        <h3 class="font-bold text-gray-600 mt-1">SPEEDMAIS | Recife, PE </h3>
-                        <p class="text-sm text-gray-600 mt-1" style="text-align: justify;">Atendimento ativo e receptivo
-                            com suporte em canais digitais. Registro, atualização e conferência de dados de clientes em
-                            sistemas internos, garantindo precisão e organização das informações. Atuação orientada à
-                            resolução de demandas e cumprimento de processos.</p>
+                        <h3 class="font-bold text-gray-900">Operador de Telemarketing | Suporte Operacional e Dados</h3>
+                        <h3 class="font-bold text-gray-600 mt-1">SPEED MAIS | Recife, PE</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">Atendimento ao cliente com registro,
+                            atualização e conferência de informações em sistemas internos (CRM). Padronização de
+                            cadastros e suporte orientado à resolução de demandas, assegurando a confiabilidade dos
+                            dados operacionais.</p>
                     </div>
                 </div>
 
             </div>
         </section>
 
-
         <section id="formacao" class="mb-20">
-            <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Formação Acadêmica
-            </h2>
+            <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Formação Acadêmica</h2>
             <div class="space-y-6">
 
-
                 <div class="flex gap-4 items-start">
-                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Ago 2026 - Dez 2027</div>
-                    <div>
-                        <h3 class="font-bold text-gray-900">Técnico em Informática para Internet | SENAI PE</h3>
-                        <p class="text-sm text-gray-600 mt-1 text-justify">
-                            Formação técnica em Tecnologia da Informação, com foco em programação, desenvolvimento
-                            de sistemas e projetos práticos
-                        </p>
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Fev 2021 - Dez 2022
                     </div>
-                </div>
-
-
-                <div class="flex gap-4 items-start">
-                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Fev 2021 - Dez 2022</div>
                     <div>
                         <h3 class="font-bold text-gray-900">Graduação em Marketing | UNIBRA</h3>
                         <p class="text-sm text-gray-600 mt-1 text-justify">
-                            Formação superior com foco em visão estratégica de negócios, análise de mercado e
+                            Formação superior com foco em visão estratégica de negócios, inteligência de mercado e
                             comportamento do consumidor.
                         </p>
                     </div>
                 </div>
 
+                <div class="flex gap-4 items-start">
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Ago 2026 - Dez 2027
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900">Técnico em Informática para Internet | SENAI PE</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Formação técnica (1.200h) em Tecnologia da Informação, com foco em programação,
+                            infraestrutura, bancos de dados e desenvolvimento de sistemas web.
+                        </p>
+                    </div>
+                </div>
 
                 <div class="border-t border-gray-200 pt-6 mt-6"></div>
 
                 <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Capacitações & Cursos
                 </h2>
 
-
-
                 <div class="flex gap-4 items-start">
-                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Jun 2026 - Dez 2026</div>
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Conclusão em Dez 2026
+                    </div>
                     <div>
-                        <h3 class="font-bold text-gray-900"> Análise de dados | Programa FAP (Softex/Aponti)</h3>
+                        <h3 class="font-bold text-gray-900">Residência em Dados e Inteligência Artificial | Deloitte,
+                            SENAI e Porto Digital</h3>
                         <p class="text-sm text-gray-600 mt-1 text-justify">
-                            Capacitação intensiva e prática do programa FAP (Softex/Aponti) estruturada sob a
-                            metodologia CRISP-DM. Abrange o ciclo completo de Análise Exploratória de Dados (EDA) e
-                            extração de métricas com Python (Pandas), consultas SQL integradas ao DuckDB, além de
-                            construção de relatórios e dashboards no Power BI e Excel.
+                            Formação prática intensiva voltada à engenharia de dados e aplicações corporativas com IA
+                            Generativa, abrangendo pipelines em Python, integração com LLMs, validação estruturada,
+                            avaliação de modelos, observabilidade e governança.
                         </p>
                     </div>
                 </div>
 
                 <div class="flex gap-4 items-start">
-                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1"> Jun 2026 - Jul 2026 </div>
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Jun 2026 - Dez 2026
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900">Análise de Dados | Programa FAP (Softex/Aponti)</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Capacitação prática estruturada sob a metodologia CRISP-DM, abrangendo Análise Exploratória
+                            de Dados (EDA) e extração de métricas com Python (Pandas), consultas SQL integradas ao
+                            DuckDB e construção de dashboards no Power BI e Excel.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 items-start">
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Concluído em Set 2026
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-gray-900">Web Data Science com Python | SENAI</h3>
+                        <p class="text-sm text-gray-600 mt-1 text-justify">
+                            Formação prática voltada à coleta, tratamento, análise estatística e visualização de dados
+                            utilizando o ecossistema Python.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4 items-start">
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Jun 2026 - Jul 2026
+                    </div>
                     <div>
                         <h3 class="font-bold text-gray-900">Fundamentos de Data Science e Inteligência Artificial | Data
                             Science Academy</h3>
                         <p class="text-sm text-gray-600 mt-1 text-justify">
-                            Curso introdutório aos fundamentos de Ciência de Dados e Inteligência Artificial, com foco
-                            em cultura orientada a dados, estatística aplicada, Machine Learning e tomada de decisão.
-                            Abordou a metodologia CRISP-DM e ferramentas como Python, SQL e Business Intelligence, além
-                            de aspectos éticos e aplicações de IA no mercado.
-
+                            Fundamentos de Ciência de Dados, estatística aplicada, Machine Learning, metodologia
+                            CRISP-DM, Python, SQL, Business Intelligence e aspectos éticos de IA no mercado.
                         </p>
                     </div>
                 </div>
 
-
                 <div class="flex gap-4 items-start">
-                    <div class="w-30 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Ago 2025 - Fev 2026</div>
+                    <div class="w-32 sm:w-36 flex-shrink-0 text-sm font-bold text-gray-500 pt-1">Ago 2025 - Fev 2026
+                    </div>
                     <div>
-                        <h3 class="font-bold text-gray-900">JavaScript com Node.js | Bolsa Futuro Digital (Softex /
-                            Aponti)</h3>
+                        <h3 class="font-bold text-gray-900">JavaScript com Node.js (Back-end) | Bolsa Futuro Digital
+                            (Softex/Aponti)</h3>
                         <p class="text-sm text-gray-600 mt-1 text-justify">
-                            Curso e acervo prático pelo programa Bolsa Futuro Digital (Softex/Aponti). Documenta a
-                            evolução técnica em desenvolvimento backend, com foco em lógica de programação,
-                            Programação Orientada a Objetos (POO), construção de APIs com Node.js e TypeScript, além
-                            da estruturação e uso de bancos de dados relacionais (MySQL).
+                            Desenvolvimento backend com foco em lógica de programação, Programação Orientada a Objetos
+                            (POO), construção de APIs com Node.js e TypeScript e modelagem de bancos de dados
+                            relacionais (MySQL).
                         </p>
                     </div>
                 </div>
@@ -342,10 +332,8 @@
             </div>
         </section>
 
-
         <section id="idiomas" class="mb-20">
-            <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Idiomas
-            </h2>
+            <h2 class="text-2xl font-bold text-gray-900 border-b border-gray-200 pb-2 mb-6">Idiomas</h2>
             <div class="flex flex-wrap gap-3">
                 <span
                     class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Português:
@@ -353,18 +341,17 @@
                 <span
                     class="px-4 py-2 bg-blue-50 border border-blue-200 rounded-full text-sm font-semibold text-gray-700">Inglês:
                     Intermediário</span>
-
+            </div>
         </section>
-
 
         <section id="contatos" class="mb-20 border-t border-gray-200 pt-10">
             <h2 class="text-2xl font-bold text-gray-900 mb-6 text-center">Contato</h2>
             <div class="flex flex-col md:flex-row justify-center gap-8 text-center md:text-left">
                 <p class="text-gray-700"><strong>Email:</strong> andrelucasct@gmail.com</p>
                 <p class="text-gray-700"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/andrezlucas/"
-                        class="text-blue-600 hover:underline">in/andrezlucas</a></p>
+                        target="_blank" class="text-blue-600 hover:underline">in/andrezlucas</a></p>
                 <p class="text-gray-700"><strong>GitHub:</strong> <a href="https://github.com/andrezlucas"
-                        class="text-blue-600 hover:underline">github.com/andrezlucas</a></p>
+                        target="_blank" class="text-blue-600 hover:underline">github.com/andrezlucas</a></p>
             </div>
         </section>
 
